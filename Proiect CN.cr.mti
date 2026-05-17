@@ -1,0 +1,64 @@
+C:/ModelSim/Proiecte/operatii.v {1 {vlog -work work -nocovercells C:/ModelSim/Proiecte/operatii.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module AND
+-- Compiling module OR
+-- Compiling module XOR
+-- Compiling module LSHIFT
+-- Compiling module RSHIFT
+-- Compiling module MUX
+
+Top level modules:
+	AND
+	OR
+	XOR
+	LSHIFT
+	RSHIFT
+	MUX
+
+} {} {}} C:/ModelSim/Proiecte/ALU.v {1 {vlog -work work -nocovercells C:/ModelSim/Proiecte/ALU.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ALU
+
+Top level modules:
+	ALU
+
+} {} {}} C:/ModelSim/Proiecte/impartitor.v {1 {vlog -work work -nocovercells C:/ModelSim/Proiecte/impartitor.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module parallel_adder_9bits
+-- Compiling module control_unit_div
+-- Compiling module restoring_division
+
+Top level modules:
+	restoring_division
+
+} {} {}} C:/ModelSim/Proiecte/inmultitor.v {1 {vlog -work work -nocovercells C:/ModelSim/Proiecte/inmultitor.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module parallel_adder
+-- Compiling module control_unit
+-- Compiling module robertson_multiplier
+
+Top level modules:
+	robertson_multiplier
+
+} {} {}} C:/ModelSim/Proiecte/ALU_tb.v {1 {vlog -work work -nocovercells C:/ModelSim/Proiecte/ALU_tb.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module ALU_testbench
+
+Top level modules:
+	ALU_testbench
+
+} {} {}} C:/ModelSim/Proiecte/impartitor_tb.v {1 {vlog -work work -nocovercells C:/ModelSim/Proiecte/impartitor_tb.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module tb_impartitor
+
+Top level modules:
+	tb_impartitor
+
+} {} {}} C:/ModelSim/Proiecte/inmultitor_tb.v {1 {vlog -work work -nocovercells C:/ModelSim/Proiecte/inmultitor_tb.v
+Model Technology ModelSim ALTERA vlog 6.5b Compiler 2009.10 Oct  1 2009
+-- Compiling module tb_robertson
+
+Top level modules:
+	tb_robertson
+
+} {} {}}
